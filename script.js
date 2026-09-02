@@ -61,6 +61,14 @@ if (contactForm) {
     });
 }
 
+// Restricted project code access
+document.querySelectorAll('.code-request-btn').forEach(button => {
+    button.addEventListener('click', function () {
+        const project = this.dataset.project || 'this project';
+        alert(`Code access for ${project} is restricted. Please ask for permission from the developer.`);
+    });
+});
+
 // Animate elements on scroll
 const observerOptions = {
     threshold: 0.1,
