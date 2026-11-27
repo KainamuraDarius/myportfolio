@@ -18,16 +18,16 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // Navbar background change on scroll
-window.addEventListener('scroll', function () {
-    const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 50) {
-        navbar.style.background = 'rgba(15, 23, 42, 0.98)';
-        navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.5)';
-    } else {
-        navbar.style.background = 'rgba(15, 23, 42, 0.95)';
-        navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.3)';
-    }
-});
+const navbar = document.querySelector('.navbar');
+const updateNavbar = () => navbar.classList.toggle('scrolled', window.scrollY > 50);
+window.addEventListener('scroll', updateNavbar, { passive: true });
+updateNavbar();
+
+// Footer year
+const yearEl = document.getElementById('year');
+if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+}
 
 // Active navigation highlight
 const sections = document.querySelectorAll('section');
@@ -78,7 +78,7 @@ const observerOptions = {
 const observer = new IntersectionObserver(function (entries) {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
-            entry.target.style.animation = 'fadeInUp 0.6s ease forwards';
+            entry.target.classList.add('revealed');
             observer.unobserve(entry.target);
         }
     });
@@ -86,7 +86,7 @@ const observer = new IntersectionObserver(function (entries) {
 
 // Observe all cards and timeline items
 document.querySelectorAll('.skill-card, .project-card, .timeline-item').forEach(el => {
-    el.style.opacity = '0';
+    el.classList.add('reveal');
     observer.observe(el);
 });
 
@@ -101,7 +101,7 @@ if (heroTitle) {
         if (i < text.length) {
             heroTitle.textContent += text.charAt(i);
             i++;
-            setTimeout(typeWriter, 100);
+            setTimeout(typeWriter, 60);
         }
     }
 

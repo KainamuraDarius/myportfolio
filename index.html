@@ -30,6 +30,10 @@
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <!-- Custom CSS -->
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -62,7 +66,7 @@
                     <div class="hero-content">
                         <h1 class="display-4 fw-bold mb-3">Hi, I'm <span class="text-accent">Kainamura Darius</span>
                         </h1>
-                        <h2 class="h3 mb-4 text-secondary">Full Stack Developer & AI Enthusiast</h2>
+                        <h2 class="hero-role h3 mb-4">Full Stack Developer & AI Enthusiast</h2>
                         <p class="lead mb-4">Passionate about building innovative web applications and exploring
                             artificial intelligence solutions. Experienced in developing comprehensive systems from
                             concept to deployment.</p>
@@ -85,8 +89,10 @@
                 </div>
                 <div class="col-lg-6 order-lg-2 order-1 mb-lg-0 mb-5">
                     <div class="hero-image">
-                        <img src="my image.jpg" alt="Kainamura Darius - Full Stack Developer"
-                            class="img-fluid rounded-circle">
+                        <div class="profile-frame">
+                            <img src="profile.jpg" alt="Portrait of Kainamura Darius" width="800" height="800"
+                                class="profile-photo">
+                        </div>
                     </div>
                 </div>
             </div>
@@ -106,11 +112,14 @@
                         <p class="lead">I am a dedicated Full Stack Developer with a strong foundation in both frontend
                             and backend technologies. Currently done pursuing my Bachelor's degree in COMPUTER SCIENCE
                             at Mbarara University of Science and Technology.</p>
-                        <p>My expertise spans across web and App development, database programming and management, and artificial intelligence.I also good at computer setup and
-maintenance, software installation and configuration, basic network support, troubleshooting hardware
-and software issues, user support and data management
-                            I have successfully developed and deployed multiple projects including Truehome app
-                            My shuttle app, i also collaborated on Report sexual harrassment app, i collaborated on Agroconnect app,iSchoolVerse site and Youth salvation ministry site  health record systems, and shuttle booking application an app that is already on playstore.</p>
+                        <p>My expertise spans web and mobile app development, database programming and management,
+                            and artificial intelligence. I am also skilled in computer setup and maintenance, software
+                            installation and configuration, basic network support, troubleshooting hardware and
+                            software issues, user support, and data management.</p>
+                        <p>I have developed and deployed the Truehome and MyShuttle apps, both live on the Play
+                            Store, and collaborated on the Report Sexual Harassment and AgroConnect apps. I have also
+                            built websites and systems for Trume Company Limited, Reality Health Bridge, Youth
+                            Salvation Ministries and Adal Energies.</p>
                         <div class="row mt-4">
                             <div class="col-md-6">
                                 <ul class="list-unstyled">
@@ -138,7 +147,7 @@ and software issues, user support and data management
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="py-5 bg-light">
+    <section id="skills" class="py-5 section-alt">
         <div class="container">
             <div class="section-title text-center mb-5">
                 <h2 class="display-5 fw-bold">Skills & Technologies</h2>
@@ -205,9 +214,12 @@ and software issues, user support and data management
                 <h2 class="display-5 fw-bold">Featured Projects</h2>
                 <div class="title-underline"></div>
             </div>
-            <div class="row g-4">
-                <!-- Project 1 -->
-                <div class="col-lg-4 col-md-6">
+
+            <!-- Mobile Apps -->
+            <h3 class="project-group-title"><i class="bi bi-phone"></i> Mobile Apps</h3>
+            <div class="row g-4 mb-5">
+                <!-- Truehome -->
+                <div class="col-lg-3 col-md-6">
                     <div class="project-card">
                         <div class="project-image">
                             <i class="bi bi-house-heart-fill"></i>
@@ -217,26 +229,50 @@ and software issues, user support and data management
                             <p>A real estate mobile application for discovering homes, exploring listings, and
                                 connecting property seekers with available opportunities.</p>
                             <div class="project-tech">
-                                <span class="tech-badge">Dart 94.4%</span>
                                 <span class="tech-badge">Flutter</span>
-                                <span class="tech-badge">JavaScript 3.4%</span>
-                                <span class="tech-badge">C++ 1%</span>
-                                <span class="tech-badge">CMake</span>
+                                <span class="tech-badge">Dart</span>
+                                <span class="tech-badge">Firebase</span>
                             </div>
-                            <div class="project-links mt-3">
-                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="Truehome"><i class="bi bi-code-slash me-1"></i> Code</button>
+                            <div class="project-links">
                                 <a href="https://play.google.com/store/apps/details?id=com.truehome.app&amp;pcampaignid=web_share"
                                     target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
                                         class="bi bi-google-play me-1"></i> Play Store</a>
                                 <a href="https://truehome-9a244.web.app/" target="_blank" rel="noopener noreferrer"
-                                    class="btn btn-sm btn-primary"><i class="bi bi-apple me-1"></i> Apple Store</a>
+                                    class="btn btn-sm btn-primary"><i class="bi bi-apple me-1"></i> App Store</a>
+                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
+                                    data-project="Truehome"><i class="bi bi-code-slash me-1"></i> Code</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                <!-- Project 2 -->
-                <div class="col-lg-4 col-md-6">
+                <!-- Report Sexual Harassment -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Report Sexual Harassment</h4>
+                            <p>A confidential reporting and case management mobile application built to support safer
+                                sexual harassment reporting workflows.</p>
+                            <div class="project-tech">
+                                <span class="tech-badge">Flutter</span>
+                                <span class="tech-badge">Dart</span>
+                                <span class="tech-badge">HTML</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://play.google.com/store/apps/details?id=com.must.report_harassment&amp;pcampaignid=web_share"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
+                                        class="bi bi-google-play me-1"></i> Play Store</a>
+                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
+                                    data-project="Report Sexual Harassment"><i class="bi bi-code-slash me-1"></i>
+                                    Code</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- MyShuttle -->
+                <div class="col-lg-3 col-md-6">
                     <div class="project-card">
                         <div class="project-image">
                             <i class="bi bi-bus-front-fill"></i>
@@ -250,69 +286,18 @@ and software issues, user support and data management
                                 <span class="tech-badge">Android</span>
                                 <span class="tech-badge">Firebase</span>
                             </div>
-                            <div class="project-links mt-3">
-                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="MyShuttle"><i class="bi bi-code-slash me-1"></i> Code</button>
+                            <div class="project-links">
                                 <a href="https://play.google.com/store/apps/details?id=must.dario.myshuttle&amp;pcampaignid=web_share"
                                     target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
                                         class="bi bi-google-play me-1"></i> Play Store</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 3 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <i class="bi bi-shield-check"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>Report Sexual Harassment</h4>
-                            <p>A confidential reporting and case management mobile application built to support safer
-                                sexual harassment reporting workflows.</p>
-                            <div class="project-tech">
-                                <span class="tech-badge">Dart 70.9%</span>
-                                <span class="tech-badge">Flutter</span>
-                                <span class="tech-badge">HTML 19%</span>
-                                <span class="tech-badge">C++ 5.1%</span>
-                                <span class="tech-badge">CMake 4%</span>
-                            </div>
-                            <div class="project-links mt-3">
                                 <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="Report Sexual Harassment"><i class="bi bi-code-slash me-1"></i>
-                                    Code</button>
-                                <a href="https://play.google.com/store/apps/details?id=com.must.report_harassment&amp;pcampaignid=web_share"
-                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
-                                        class="bi bi-google-play me-1"></i> Play Store</a>
+                                    data-project="MyShuttle"><i class="bi bi-code-slash me-1"></i> Code</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                <!-- Project 4 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <i class="bi bi-journal-richtext"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>iSchoolVerse</h4>
-                            <p>A digital learning workspace for schools, focused on notes, assignments, exam
-                                preparation, annotation, marking, and learning resource uploads.</p>
-                            <div class="project-tech">
-                                <span class="tech-badge">PHP 65%</span>
-                                <span class="tech-badge">JavaScript 15.4%</span>
-                                <span class="tech-badge">CSS 14.7%</span>
-                                <span class="tech-badge">PLpgSQL 4.8%</span>
-                            </div>
-                            <div class="project-links mt-3">
-                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="iSchoolVerse"><i class="bi bi-code-slash me-1"></i> Code</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 5 -->
-                <div class="col-lg-4 col-md-6">
+                <!-- AgroConnect -->
+                <div class="col-lg-3 col-md-6">
                     <div class="project-card">
                         <div class="project-image">
                             <i class="bi bi-basket-fill"></i>
@@ -323,131 +308,123 @@ and software issues, user support and data management
                                 verification, marketplace listings, orders, payments, and SMS alerts.</p>
                             <div class="project-tech">
                                 <span class="tech-badge">React Native</span>
+                                <span class="tech-badge">JavaScript</span>
                                 <span class="tech-badge">Firebase</span>
-                                <span class="tech-badge">JavaScript 95.8%</span>
-                                <span class="tech-badge">CSS 2.5%</span>
-                                <span class="tech-badge">HTML</span>
                             </div>
-                            <div class="project-links mt-3">
+                            <div class="project-links">
                                 <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
                                     data-project="AgroConnect"><i class="bi bi-code-slash me-1"></i> Code</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                <!-- Project 6 -->
-                <div class="col-lg-4 col-md-6">
+            </div>
+
+            <!-- Websites & Systems -->
+            <h3 class="project-group-title"><i class="bi bi-globe2"></i> Websites &amp; Systems</h3>
+            <div class="row g-4">
+                <!-- Trume Company Limited -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Trume Company Limited</h4>
+                            <p>Corporate website for a Kampala-based property technology startup and the company behind
+                                Truehome, covering its solutions, partners, insights and contact channels.</p>
+                            <div class="project-tech">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://trumecompanyltd.truehome.com.ug/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
+                                        class="bi bi-box-arrow-up-right me-1"></i> Website</a>
+                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
+                                    data-project="Trume Company Limited"><i class="bi bi-code-slash me-1"></i>
+                                    Code</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Health Record System -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="bi bi-capsule"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Reality Health Bridge</h4>
+                            <p>A stock book system for health facilities covering stock in, dispensing and sales,
+                                inventory, expiry tracking, finance, reports and team roles, with offline storage and
+                                Google Drive backup.</p>
+                            <div class="project-tech">
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">IndexedDB</span>
+                                <span class="tech-badge">Google Drive API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://hrb.truehome.com.ug/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
+                                        class="bi bi-box-arrow-up-right me-1"></i> Website</a>
+                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
+                                    data-project="Reality Health Bridge"><i class="bi bi-code-slash me-1"></i>
+                                    Code</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Youth Salvation Ministries -->
+                <div class="col-lg-3 col-md-6">
                     <div class="project-card">
                         <div class="project-image">
                             <i class="bi bi-people-fill"></i>
                         </div>
                         <div class="project-content">
-                            <h4>Youths Salvation Ministry</h4>
+                            <h4>Youth Salvation Ministries</h4>
                             <p>A Christian youth ministry website presenting Y.S.M's mission, programmes, leadership,
                                 events, gallery, and opportunities to join or support the ministry.</p>
-                            <div class="project-tech">
-                                <span class="tech-badge">Spiritual Growth</span>
-                                <span class="tech-badge">Youth Empowerment</span>
-                                <span class="tech-badge">Community Support</span>
-                                <span class="tech-badge">Life Skills</span>
-                            </div>
-                            <div class="project-links mt-3">
-                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="Youths Salvation Ministry"><i class="bi bi-code-slash me-1"></i>
-                                    Code</button>
-                                <a href="https://youthsalvationministry.rf.gd/" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
-                                        class="bi bi-box-arrow-up-right me-1"></i> Website</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 7 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <i class="bi bi-hospital-fill"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>HIV Record Keeping System</h4>
-                            <p>A secure health management system for tracking and managing HIV patient records
-                                efficiently.</p>
-                            <div class="project-tech">
-                                <span class="tech-badge">Django</span>
-                                <span class="tech-badge">Python</span>
-                                <span class="tech-badge">PostgreSQL</span>
-                            </div>
-                            <div class="project-links mt-3">
-                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="HIV Record Keeping System"><i class="bi bi-code-slash me-1"></i>
-                                    Code</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 8 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <i class="bi bi-robot"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>Machine Learning Projects</h4>
-                            <p>Collection of AI and machine learning projects including supervised learning and data
-                                analysis.</p>
-                            <div class="project-tech">
-                                <span class="tech-badge">Python</span>
-                                <span class="tech-badge">ML</span>
-                                <span class="tech-badge">AI</span>
-                            </div>
-                            <div class="project-links mt-3">
-                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="Machine Learning Projects"><i class="bi bi-code-slash me-1"></i>
-                                    Code</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 9 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <i class="bi bi-mortarboard-fill"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>University Management</h4>
-                            <p>Comprehensive university administration system for managing academic and administrative
-                                operations.</p>
-                            <div class="project-tech">
-                                <span class="tech-badge">Django</span>
-                                <span class="tech-badge">JavaScript</span>
-                                <span class="tech-badge">MySQL</span>
-                            </div>
-                            <div class="project-links mt-3">
-                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="University Management"><i class="bi bi-code-slash me-1"></i>
-                                    Code</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 10 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <i class="bi bi-house-door-fill"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>Hostel Booking System</h4>
-                            <p>Online platform for students to browse, book, and manage hostel accommodations.</p>
                             <div class="project-tech">
                                 <span class="tech-badge">HTML</span>
                                 <span class="tech-badge">CSS</span>
                                 <span class="tech-badge">JavaScript</span>
                             </div>
-                            <div class="project-links mt-3">
+                            <div class="project-links">
+                                <a href="https://youthsalvationministry.rf.gd/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
+                                        class="bi bi-box-arrow-up-right me-1"></i> Website</a>
                                 <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
-                                    data-project="Hostel Booking System"><i class="bi bi-code-slash me-1"></i>
+                                    data-project="Youth Salvation Ministries"><i class="bi bi-code-slash me-1"></i>
+                                    Code</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Adal Energies -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="bi bi-lightning-charge-fill"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Adal Energies</h4>
+                            <p>Website for an LPG cooking gas distributor in Mbarara, with a cylinder and accessories
+                                catalogue, an energy savings planner, online and WhatsApp ordering, and delivery
+                                hubs.</p>
+                            <div class="project-tech">
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Vite</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://adalenergies.com/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary"><i
+                                        class="bi bi-box-arrow-up-right me-1"></i> Website</a>
+                                <button type="button" class="btn btn-sm btn-outline-primary code-request-btn"
+                                    data-project="Adal Energies"><i class="bi bi-code-slash me-1"></i>
                                     Code</button>
                             </div>
                         </div>
@@ -458,7 +435,7 @@ and software issues, user support and data management
     </section>
 
     <!-- Experience Section -->
-    <section id="experience" class="py-5 bg-light">
+    <section id="experience" class="py-5 section-alt">
         <div class="container">
             <div class="section-title text-center mb-5">
                 <h2 class="display-5 fw-bold">Experience & Education</h2>
@@ -630,8 +607,7 @@ and software issues, user support and data management
     <!-- Footer -->
     <footer class="footer py-4">
         <div class="container text-center">
-            <p class="mb-0">&copy; 2025 Kainamura Darius. All rights reserved.</p>
-            <p class="mb-0 mt-2">Built with <i class="bi bi-heart-fill text-danger"></i></p>
+            <p class="mb-0">&copy; <span id="year">2026</span> Kainamura Darius. All rights reserved.</p>
         </div>
     </footer>
 
